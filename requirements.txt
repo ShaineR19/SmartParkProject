@@ -1,0 +1,6 @@
+av
+fast_alpr[onnx]
+InvoiceGenerator==1.2.0
+pandas==3.0.6
+streamlit==1.65.0
+streamlit_webrtc
