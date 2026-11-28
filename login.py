@@ -51,7 +51,7 @@ def show_login():
             key="login_password"
         )
 
-        if st.button("Login", use_container_width=True):
+        if st.button("Login", width="stretch"):
 
             username = username.strip().lower()
 
@@ -129,7 +129,7 @@ def show_login():
 
         if st.button(
             "Create Account",
-            use_container_width=True
+            width="stretch"
         ):
 
             new_username = new_username.strip().lower()

@@ -143,7 +143,7 @@ def show_reports():
 
         st.dataframe(
             display_transactions,
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 

@@ -75,7 +75,7 @@ def show_invoices():
     st.write("")
 
     # Generate and download PDF button
-    if st.button("Generate Invoice PDF", use_container_width=True):
+    if st.button("Generate Invoice PDF", width="stretch"):
         try:
             tx_id = selected_row["transaction_id"]
             if pd.isna(tx_id) or not tx_id:
@@ -100,7 +100,7 @@ def show_invoices():
                 data=pdf_bytes,
                 file_name=f"Invoice_{selected_row['license_plate']}.pdf",
                 mime="application/pdf",
-                use_container_width=True,
+                width="stretch",
             )
         except Exception as e:
             st.error(f"Error generating invoice: {e}")

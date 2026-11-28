@@ -130,7 +130,7 @@ else:
             f"Logged in as: {st.session_state.get('username', '')}"
         )
 
-        if st.button("Logout", use_container_width=True):
+        if st.button("Logout", width="stretch"):
 
             st.session_state.logged_in = False
             st.session_state.username = ""

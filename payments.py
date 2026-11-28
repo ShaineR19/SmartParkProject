@@ -69,7 +69,7 @@ def show_payments():
 
             if st.button(
                 "Complete Payment",
-                use_container_width=True
+                width="stretch"
             ):
 
                 try:
@@ -165,7 +165,7 @@ def show_payments():
 
         st.dataframe(
             payment_data,
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
